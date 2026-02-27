@@ -3,8 +3,8 @@ const posts = [
     name: "Vincent van Gogh",
     username: "vincey1853",
     location: "Zundert, Netherlands",
-    avatar: "images/avatar-vangogh.jpg",
-    post: "images/post-vangogh.jpg",
+    avatar: "avatar-vangogh.jpg",
+    post: "post-vangogh.jpg",
     comments: ["just took a few mushrooms lol"],
     likes: 21,
   },
@@ -12,8 +12,8 @@ const posts = [
     name: "Gustave Courbet",
     username: "gus1819",
     location: "Ornans, France",
-    avatar: "images/avatar-courbet.jpg",
-    post: "images/post-courbet.jpg",
+    avatar: "avatar-courbet.jpg",
+    post: "post-courbet.jpg",
     comments: ["i'm feelin a bit stressed tbh"],
     likes: 4,
   },
@@ -21,8 +21,8 @@ const posts = [
     name: "Joseph Ducreux",
     username: "jd1735",
     location: "Paris, France",
-    avatar: "images/avatar-ducreux.jpg",
-    post: "images/post-ducreux.jpg",
+    avatar: "avatar-ducreux.jpg",
+    post: "post-ducreux.jpg",
     comments: [
       "gm friends! which coin are YOU stacking up today?? post below and WAGMI!",
     ],
@@ -41,7 +41,7 @@ posts.forEach((p) => {
 
   const postAvatarEl = document.createElement("img");
   postAvatarEl.className = "post-avatar";
-  postAvatarEl.setAttribute("src", p.avatar);
+  postAvatarEl.setAttribute("src", "/images/" + p.avatar);
   postAvatarEl.setAttribute("alt", p.username + " avatar");
   postAvatarEl.setAttribute("title", p.username + " avatar");
   postHeadEl.appendChild(postAvatarEl);
@@ -56,20 +56,20 @@ posts.forEach((p) => {
   // Post Main Image
   const postImage = document.createElement("section");
   postImage.className = "post-img";
-  postImage.innerHTML = ` <img src="${p.post}" />`;
+  postImage.innerHTML = ` <img src="/images/${p.post}" />`;
   postEl.appendChild(postImage);
 
   //   Post Icons
   const postIconsEl = document.createElement("section");
   postIconsEl.className = "post-icons";
   postIconsEl.innerHTML = `<a href="#" title="send a heart"
-              ><img src="./images/icon-heart.png"
+              ><img src="/images/icon-heart.png"
             /></a>
             <a href="#" title="comment"
-              ><img src="./images/icon-comment.png"
+              ><img src="/images/icon-comment.png"
             /></a>
             <a href="#" title="send message"
-              ><img src="./images/icon-dm.png"
+              ><img src="/images/icon-dm.png"
             /></a>`;
   postEl.appendChild(postIconsEl);
 
